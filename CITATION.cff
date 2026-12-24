@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Underkill in your research, please cite this software."
+type: software
+title: Underkill
+authors:
+  - family-names: Raevskiy
+    given-names: Rudolf
+license: MIT
+version: "0.1.0"
+repository-code: https://github.com/lanesket/underkill-agent

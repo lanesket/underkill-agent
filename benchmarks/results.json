@@ -1,0 +1,1914 @@
+[
+  {
+    "model": "openai/gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "effort_source": "openrouter_default",
+    "dataset": "swe-bench/swe-bench-verified",
+    "revision": "sha256:b934b0cc3dc800fe945eaf9f1623329db97ee3133c706d20644524c7759fb341",
+    "trials": {
+      "astropy__astropy-7336": {
+        "passed": true,
+        "cost_usd": 0.05203611,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 44.08,
+        "input": 48208,
+        "cached": 35342,
+        "output": 1471,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 339,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11099": {
+        "passed": true,
+        "cost_usd": 0.031555125,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 31.15,
+        "input": 30240,
+        "cached": 23360,
+        "output": 1119,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 19,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11206": {
+        "passed": true,
+        "cost_usd": 0.057883455,
+        "requests": 12,
+        "bash": 11,
+        "seconds": 76.52,
+        "input": 61105,
+        "cached": 50246,
+        "output": 2358,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 4,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11333": {
+        "passed": true,
+        "cost_usd": 0.0851907,
+        "requests": 14,
+        "bash": 13,
+        "seconds": 71.33,
+        "input": 117545,
+        "cached": 100425,
+        "output": 2914,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12262": {
+        "passed": true,
+        "cost_usd": 0.067019085,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 103.1,
+        "input": 62306,
+        "cached": 47022,
+        "output": 2203,
+        "target": {
+          "passed": 4,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 18,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12304": {
+        "passed": true,
+        "cost_usd": 0.04679976,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 50.92,
+        "input": 47857,
+        "cached": 38202,
+        "output": 1720,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12419": {
+        "passed": true,
+        "cost_usd": 0.079977345,
+        "requests": 12,
+        "bash": 11,
+        "seconds": 81.16,
+        "input": 99277,
+        "cached": 82504,
+        "output": 2706,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 0,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13128": {
+        "passed": true,
+        "cost_usd": 0.100324245,
+        "requests": 14,
+        "bash": 13,
+        "seconds": 65.55,
+        "input": 127719,
+        "cached": 107254,
+        "output": 3464,
+        "target": {
+          "passed": 7,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 134,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13346": {
+        "passed": true,
+        "cost_usd": 0.132045585,
+        "requests": 15,
+        "bash": 14,
+        "seconds": 111.62,
+        "input": 193856,
+        "cached": 171172,
+        "output": 5255,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 65,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13658": {
+        "passed": true,
+        "cost_usd": 0.054747525,
+        "requests": 8,
+        "bash": 7,
+        "seconds": 123.85,
+        "input": 51485,
+        "cached": 37180,
+        "output": 1343,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 181,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13809": {
+        "passed": false,
+        "cost_usd": 0.079681455,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 100.36,
+        "input": 82548,
+        "cached": 66031,
+        "output": 2895,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 244,
+          "failed": 1
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14011": {
+        "passed": false,
+        "cost_usd": 0.098043645,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 90.72,
+        "input": 122966,
+        "cached": 104789,
+        "output": 3835,
+        "target": {
+          "passed": 0,
+          "failed": 17
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14053": {
+        "passed": true,
+        "cost_usd": 0.10916178,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 75.94,
+        "input": 148487,
+        "cached": 127506,
+        "output": 3878,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 31,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14725": {
+        "passed": true,
+        "cost_usd": 0.119602455,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 80.42,
+        "input": 147337,
+        "cached": 123956,
+        "output": 4409,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 64,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14855": {
+        "passed": true,
+        "cost_usd": 0.056436135,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 59.02,
+        "input": 64492,
+        "cached": 50452,
+        "output": 1433,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 325,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15128": {
+        "passed": true,
+        "cost_usd": 0.108974775,
+        "requests": 12,
+        "bash": 11,
+        "seconds": 82.2,
+        "input": 136587,
+        "cached": 115785,
+        "output": 4022,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 282,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15569": {
+        "passed": true,
+        "cost_usd": 0.052374945,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 37.72,
+        "input": 47996,
+        "cached": 35804,
+        "output": 1683,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 242,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15629": {
+        "passed": true,
+        "cost_usd": 0.419839665,
+        "requests": 30,
+        "bash": 29,
+        "seconds": 288.52,
+        "input": 1014033,
+        "cached": 954398,
+        "output": 15585,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 115,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15930": {
+        "passed": true,
+        "cost_usd": 0.056510475,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 37.09,
+        "input": 52628,
+        "cached": 39340,
+        "output": 1772,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 88,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16493": {
+        "passed": true,
+        "cost_usd": 0.03287298,
+        "requests": 8,
+        "bash": 7,
+        "seconds": 27.81,
+        "input": 23748,
+        "cached": 15876,
+        "output": 1114,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 91,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16901": {
+        "passed": true,
+        "cost_usd": 0.067395405,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 45.95,
+        "input": 63462,
+        "cached": 49286,
+        "output": 2463,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 6,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16950": {
+        "passed": false,
+        "cost_usd": 0.07833882,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 67.49,
+        "input": 93686,
+        "cached": 77109,
+        "output": 2679,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 1
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-7530": {
+        "passed": true,
+        "cost_usd": 0.064161195,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 42.6,
+        "input": 73558,
+        "cached": 59569,
+        "output": 2112,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "matplotlib__matplotlib-23476": {
+        "passed": true,
+        "cost_usd": 0.096453525,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 117.34,
+        "input": 129262,
+        "cached": 110795,
+        "output": 3463,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 104,
+          "failed": 0
+        }
+      },
+      "matplotlib__matplotlib-24970": {
+        "passed": true,
+        "cost_usd": 0.0591591,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 73.08,
+        "input": 45004,
+        "cached": 31350,
+        "output": 2000,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 253,
+          "failed": 0
+        }
+      },
+      "pallets__flask-5014": {
+        "passed": true,
+        "cost_usd": 0.05884893,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 37.85,
+        "input": 63654,
+        "cached": 48806,
+        "output": 1499,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "psf__requests-1766": {
+        "passed": false,
+        "cost_usd": 0.06951399,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 39.19,
+        "input": 80127,
+        "cached": 63128,
+        "output": 1852,
+        "target": {
+          "passed": 6,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 77,
+          "failed": 2
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "pydata__xarray-3151": {
+        "passed": true,
+        "cost_usd": 0.06432048,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 74.97,
+        "input": 82910,
+        "cached": 68501,
+        "output": 1840,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 66,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "pylint-dev__pylint-4551": {
+        "passed": false,
+        "cost_usd": 0.183467025,
+        "requests": 19,
+        "bash": 18,
+        "seconds": 170.27,
+        "input": 324276,
+        "cached": 293210,
+        "output": 6849,
+        "target": {
+          "passed": 0,
+          "failed": 10
+        },
+        "existing": {
+          "passed": 0,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "pytest-dev__pytest-5631": {
+        "passed": true,
+        "cost_usd": 0.08795997,
+        "requests": 12,
+        "bash": 11,
+        "seconds": 97.37,
+        "input": 119590,
+        "cached": 99144,
+        "output": 2276,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 15,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "passed": true,
+        "cost_usd": 0.06445005,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 50.81,
+        "input": 75544,
+        "cached": 61395,
+        "output": 2033,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 47,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-11310": {
+        "passed": true,
+        "cost_usd": 0.11272632,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 105.79,
+        "input": 137345,
+        "cached": 116639,
+        "output": 4469,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 50,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-25747": {
+        "passed": true,
+        "cost_usd": 0.102125625,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 69.82,
+        "input": 129502,
+        "cached": 108515,
+        "output": 3396,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 14,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-25973": {
+        "passed": true,
+        "cost_usd": 0.09469446,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 139.05,
+        "input": 102484,
+        "cached": 78172,
+        "output": 2253,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 72,
+          "failed": 0
+        }
+      },
+      "sphinx-doc__sphinx-9281": {
+        "passed": false,
+        "cost_usd": 0.077338275,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 75.23,
+        "input": 85353,
+        "cached": 67755,
+        "output": 2403,
+        "target": {
+          "passed": 0,
+          "failed": 1
+        },
+        "existing": {
+          "passed": 38,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sphinx-doc__sphinx-9367": {
+        "passed": true,
+        "cost_usd": 0.04240173,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 34.45,
+        "input": 34433,
+        "cached": 23236,
+        "output": 1068,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 25,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sphinx-doc__sphinx-9461": {
+        "passed": true,
+        "cost_usd": 0.18454065,
+        "requests": 17,
+        "bash": 16,
+        "seconds": 125.4,
+        "input": 290311,
+        "cached": 255190,
+        "output": 6292,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-12481": {
+        "passed": true,
+        "cost_usd": 0.066496185,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 92.84,
+        "input": 51796,
+        "cached": 37972,
+        "output": 2590,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 7,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-13480": {
+        "passed": true,
+        "cost_usd": 0.04721367,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 48.04,
+        "input": 44573,
+        "cached": 33124,
+        "output": 1406,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 43,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-13551": {
+        "passed": true,
+        "cost_usd": 0.07976682,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 107.02,
+        "input": 104671,
+        "cached": 84634,
+        "output": 1809,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15017": {
+        "passed": true,
+        "cost_usd": 0.118076175,
+        "requests": 16,
+        "bash": 15,
+        "seconds": 85.21,
+        "input": 210091,
+        "cached": 184330,
+        "output": 3038,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 14,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15349": {
+        "passed": true,
+        "cost_usd": 0.062510805,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 39.13,
+        "input": 64232,
+        "cached": 48706,
+        "output": 1694,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 3,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15599": {
+        "passed": true,
+        "cost_usd": 0.06451284,
+        "requests": 8,
+        "bash": 7,
+        "seconds": 70.91,
+        "input": 49361,
+        "cached": 36703,
+        "output": 2662,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 80,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15875": {
+        "passed": true,
+        "cost_usd": 0.074086635,
+        "requests": 11,
+        "bash": 10,
+        "seconds": 70.93,
+        "input": 78888,
+        "cached": 61932,
+        "output": 2296,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 80,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-16450": {
+        "passed": true,
+        "cost_usd": 0.085151115,
+        "requests": 14,
+        "bash": 13,
+        "seconds": 254.29,
+        "input": 126949,
+        "cached": 108688,
+        "output": 2574,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 38,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-17318": {
+        "passed": true,
+        "cost_usd": 0.092348235,
+        "requests": 12,
+        "bash": 11,
+        "seconds": 130.92,
+        "input": 147871,
+        "cached": 129137,
+        "output": 2822,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 10,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-18763": {
+        "passed": false,
+        "cost_usd": 0.04871622,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 36.99,
+        "input": 47336,
+        "cached": 36134,
+        "output": 1590,
+        "target": {
+          "passed": 0,
+          "failed": 1
+        },
+        "existing": {
+          "passed": 141,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-20428": {
+        "passed": false,
+        "cost_usd": 0.081951555,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 105.81,
+        "input": 128402,
+        "cached": 112511,
+        "output": 2709,
+        "target": {
+          "passed": 0,
+          "failed": 1
+        },
+        "existing": {
+          "passed": 154,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-22914": {
+        "passed": true,
+        "cost_usd": 0.0900018,
+        "requests": 13,
+        "bash": 12,
+        "seconds": 57.92,
+        "input": 148261,
+        "cached": 127165,
+        "output": 2128,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-23824": {
+        "passed": true,
+        "cost_usd": 0.039039315,
+        "requests": 8,
+        "bash": 7,
+        "seconds": 37.08,
+        "input": 33431,
+        "cached": 24798,
+        "output": 1361,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      }
+    }
+  },
+  {
+    "model": "anthropic/claude-opus-5.6",
+    "reasoning_effort": "medium",
+    "effort_source": "openrouter_default",
+    "dataset": "swe-bench/swe-bench-verified",
+    "revision": "sha256:b934b0cc3dc800fe945eaf9f1623329db97ee3133c706d20644524c7759fb341",
+    "trials": {
+      "astropy__astropy-7336": {
+        "passed": true,
+        "cost_usd": 0.15512196,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 57.7,
+        "input": 48600,
+        "cached": 32686,
+        "output": 3082,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 339,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11099": {
+        "passed": true,
+        "cost_usd": 0.06986217,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 39.19,
+        "input": 15483,
+        "cached": 9327,
+        "output": 1695,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 19,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11206": {
+        "passed": true,
+        "cost_usd": 0.12725895,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 66.32,
+        "input": 24697,
+        "cached": 14720,
+        "output": 3419,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 4,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-11333": {
+        "passed": true,
+        "cost_usd": 0.11066538,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 48.69,
+        "input": 25080,
+        "cached": 14603,
+        "output": 2505,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12262": {
+        "passed": true,
+        "cost_usd": 0.12962565,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 52.13,
+        "input": 53887,
+        "cached": 40535,
+        "output": 2430,
+        "target": {
+          "passed": 4,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 18,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12304": {
+        "passed": true,
+        "cost_usd": 0.11830014,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 50.13,
+        "input": 27022,
+        "cached": 18194,
+        "output": 3245,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-12419": {
+        "passed": true,
+        "cost_usd": 0.21777105,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 57.54,
+        "input": 116209,
+        "cached": 90935,
+        "output": 3143,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 0,
+          "failed": 0
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13128": {
+        "passed": true,
+        "cost_usd": 0.35730009,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 702.78,
+        "input": 96949,
+        "cached": 55634,
+        "output": 6130,
+        "target": {
+          "passed": 7,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 134,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13346": {
+        "passed": true,
+        "cost_usd": 0.32751138,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 89.77,
+        "input": 99080,
+        "cached": 69623,
+        "output": 7536,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 65,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13658": {
+        "passed": true,
+        "cost_usd": 0.10118934,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 148.18,
+        "input": 28946,
+        "cached": 19714,
+        "output": 2314,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 181,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-13809": {
+        "passed": true,
+        "cost_usd": 0.15535044,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 121.51,
+        "input": 37894,
+        "cached": 21239,
+        "output": 3022,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 245,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14011": {
+        "passed": false,
+        "cost_usd": 0.24400383,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 200.04,
+        "input": 65759,
+        "cached": 44633,
+        "output": 5892,
+        "target": {
+          "passed": 0,
+          "failed": 17
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14053": {
+        "passed": true,
+        "cost_usd": 0.25607652,
+        "requests": 8,
+        "bash": 7,
+        "seconds": 80.21,
+        "input": 131494,
+        "cached": 106577,
+        "output": 4900,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 31,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14725": {
+        "passed": true,
+        "cost_usd": 0.31455291,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 147.96,
+        "input": 101401,
+        "cached": 70341,
+        "output": 6511,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 64,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-14855": {
+        "passed": true,
+        "cost_usd": 0.14892822,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 177.33,
+        "input": 48814,
+        "cached": 33367,
+        "output": 2897,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 325,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15128": {
+        "passed": true,
+        "cost_usd": 0.28720335,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 89.45,
+        "input": 94433,
+        "cached": 70605,
+        "output": 7014,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 282,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15569": {
+        "passed": true,
+        "cost_usd": 0.22297464,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 1272.65,
+        "input": 48054,
+        "cached": 17429,
+        "output": 2788,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 242,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15629": {
+        "passed": true,
+        "cost_usd": 0.50856834,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 153.9,
+        "input": 239188,
+        "cached": 195439,
+        "output": 11327,
+        "target": {
+          "passed": 2,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 115,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-15930": {
+        "passed": true,
+        "cost_usd": 0.1121694,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 39.09,
+        "input": 27994,
+        "cached": 17590,
+        "output": 2565,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 88,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16493": {
+        "passed": true,
+        "cost_usd": 0.12504891,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 97.94,
+        "input": 40605,
+        "cached": 29091,
+        "output": 2786,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 91,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16901": {
+        "passed": true,
+        "cost_usd": 0.14982975,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 46.62,
+        "input": 46955,
+        "cached": 33460,
+        "output": 3427,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 6,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "django__django-16950": {
+        "passed": true,
+        "cost_usd": 0.20068062,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 122.33,
+        "input": 69720,
+        "cached": 51917,
+        "output": 4587,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 3,
+          "failed": 0
+        }
+      },
+      "django__django-7530": {
+        "passed": true,
+        "cost_usd": 0.21163464,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 65.4,
+        "input": 65202,
+        "cached": 45829,
+        "output": 4777,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "matplotlib__matplotlib-23476": {
+        "passed": true,
+        "cost_usd": 0.28434756,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 154.17,
+        "input": 85514,
+        "cached": 62956,
+        "output": 7272,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 104,
+          "failed": 0
+        }
+      },
+      "matplotlib__matplotlib-24970": {
+        "passed": true,
+        "cost_usd": 0.10641498,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 185.05,
+        "input": 22188,
+        "cached": 13513,
+        "output": 2764,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 253,
+          "failed": 0
+        }
+      },
+      "pallets__flask-5014": {
+        "passed": true,
+        "cost_usd": 0.08758869,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 29.62,
+        "input": 20899,
+        "cached": 12539,
+        "output": 1956,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "psf__requests-1766": {
+        "passed": false,
+        "cost_usd": 0.12338928,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 81.83,
+        "input": 25422,
+        "cached": 14868,
+        "output": 3089,
+        "target": {
+          "passed": 6,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 77,
+          "failed": 2
+        },
+        "regraded": true,
+        "trial_limit_usd": 1.0
+      },
+      "pydata__xarray-3151": {
+        "passed": true,
+        "cost_usd": 0.12658758,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 43.63,
+        "input": 34788,
+        "cached": 21973,
+        "output": 2605,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 66,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "pylint-dev__pylint-4551": {
+        "passed": true,
+        "cost_usd": 0.50040039,
+        "requests": 9,
+        "bash": 8,
+        "seconds": 430.88,
+        "input": 210219,
+        "cached": 175234,
+        "output": 13331,
+        "target": {
+          "passed": 10,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 0,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "pytest-dev__pytest-5631": {
+        "passed": true,
+        "cost_usd": 0.09847341,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 44.59,
+        "input": 25227,
+        "cached": 15846,
+        "output": 2186,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 15,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "passed": true,
+        "cost_usd": 0.10938606,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 32.98,
+        "input": 29348,
+        "cached": 18311,
+        "output": 2267,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 47,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-11310": {
+        "passed": true,
+        "cost_usd": 0.16171407,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 65.59,
+        "input": 51299,
+        "cached": 35052,
+        "output": 3289,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 50,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-25747": {
+        "passed": true,
+        "cost_usd": 0.24125598,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 416.35,
+        "input": 44852,
+        "cached": 18013,
+        "output": 4599,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 14,
+          "failed": 0
+        }
+      },
+      "scikit-learn__scikit-learn-25973": {
+        "passed": true,
+        "cost_usd": 0.15064875,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 48.42,
+        "input": 40389,
+        "cached": 22800,
+        "output": 2549,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 72,
+          "failed": 0
+        }
+      },
+      "sphinx-doc__sphinx-9281": {
+        "passed": true,
+        "cost_usd": 0.09611952,
+        "requests": 3,
+        "bash": 2,
+        "seconds": 31.53,
+        "input": 14528,
+        "cached": 5927,
+        "output": 2368,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 38,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sphinx-doc__sphinx-9367": {
+        "passed": true,
+        "cost_usd": 0.09006921,
+        "requests": 3,
+        "bash": 2,
+        "seconds": 25.94,
+        "input": 19837,
+        "cached": 8991,
+        "output": 1488,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 25,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sphinx-doc__sphinx-9461": {
+        "passed": true,
+        "cost_usd": 0.53015046,
+        "requests": 10,
+        "bash": 9,
+        "seconds": 243.03,
+        "input": 250048,
+        "cached": 209286,
+        "output": 12963,
+        "target": {
+          "passed": 3,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 59,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-12481": {
+        "passed": true,
+        "cost_usd": 0.10639608,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 52.2,
+        "input": 23282,
+        "cached": 12423,
+        "output": 2228,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 7,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-13480": {
+        "passed": true,
+        "cost_usd": 0.11439435,
+        "requests": 5,
+        "bash": 4,
+        "seconds": 57.71,
+        "input": 37875,
+        "cached": 26020,
+        "output": 2224,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 43,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-13551": {
+        "passed": true,
+        "cost_usd": 0.19328589,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 115.55,
+        "input": 38843,
+        "cached": 19709,
+        "output": 4224,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15017": {
+        "passed": false,
+        "cost_usd": 0.25330746,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 89.63,
+        "input": 95516,
+        "cached": 68146,
+        "output": 4539,
+        "target": {
+          "passed": 0,
+          "failed": 1
+        },
+        "existing": {
+          "passed": 14,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15349": {
+        "passed": true,
+        "cost_usd": 0.08415225,
+        "requests": 3,
+        "bash": 2,
+        "seconds": 23.46,
+        "input": 14329,
+        "cached": 5865,
+        "output": 1833,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 3,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15599": {
+        "passed": true,
+        "cost_usd": 0.16199169,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 452.38,
+        "input": 39595,
+        "cached": 24664,
+        "output": 3735,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 80,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-15875": {
+        "passed": true,
+        "cost_usd": 0.10143231,
+        "requests": 3,
+        "bash": 2,
+        "seconds": 391.12,
+        "input": 10823,
+        "cached": 1101,
+        "output": 2389,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 80,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-16450": {
+        "passed": true,
+        "cost_usd": 0.11671842,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 388.36,
+        "input": 24952,
+        "cached": 14527,
+        "output": 2807,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 38,
+          "failed": 0
+        }
+      },
+      "sympy__sympy-17318": {
+        "passed": true,
+        "cost_usd": 0.15311688,
+        "requests": 4,
+        "bash": 3,
+        "seconds": 68.08,
+        "input": 37314,
+        "cached": 22028,
+        "output": 3250,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 10,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-18763": {
+        "passed": false,
+        "cost_usd": 0.20234529,
+        "requests": 6,
+        "bash": 5,
+        "seconds": 83.95,
+        "input": 61687,
+        "cached": 44469,
+        "output": 4887,
+        "target": {
+          "passed": 0,
+          "failed": 1
+        },
+        "existing": {
+          "passed": 141,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-20428": {
+        "passed": true,
+        "cost_usd": 0.51319947,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 2007.32,
+        "input": 124779,
+        "cached": 53812,
+        "output": 6159,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 154,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-22914": {
+        "passed": true,
+        "cost_usd": 0.2840943,
+        "requests": 7,
+        "bash": 6,
+        "seconds": 63.79,
+        "input": 128606,
+        "cached": 96535,
+        "output": 4546,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 17,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      },
+      "sympy__sympy-23824": {
+        "passed": true,
+        "cost_usd": 0.12728856,
+        "requests": 3,
+        "bash": 2,
+        "seconds": 32.64,
+        "input": 22708,
+        "cached": 10151,
+        "output": 2821,
+        "target": {
+          "passed": 1,
+          "failed": 0
+        },
+        "existing": {
+          "passed": 2,
+          "failed": 0
+        },
+        "trial_limit_usd": 1.0
+      }
+    }
+  }
+]

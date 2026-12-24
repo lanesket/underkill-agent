@@ -1,0 +1,6 @@
+/target/
+.env
+.env.*
+.DS_Store
+__pycache__/
+.ruff_cache/

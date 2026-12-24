@@ -1,0 +1,31 @@
+[package]
+name = "underkill"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "A minimal agent harness in Rust with a 129-line core you can modify and benchmark."
+license = "MIT"
+repository = "https://github.com/lanesket/underkill-agent"
+
+[dependencies]
+anyhow = "1"
+curl = "0.4"
+httpdate = "1"
+nix = { version = "0.31", features = ["signal", "term"] }
+rustyline = { version = "19.0.0", default-features = false, features = ["custom-bindings"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+signal-hook = "0.3"
+unicode-width = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+strip = true
+lto = true
+opt-level = "s"
+
+[[test]]
+name = "cli"
+harness = false
