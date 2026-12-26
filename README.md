@@ -15,12 +15,12 @@ The model can answer, run a command with `bash`, or call `compact` to replace ea
 
 ## Quick start
 
-Download a prebuilt binary for macOS Apple Silicon or Ubuntu 24.04 x86-64 from [GitHub Releases](https://github.com/lanesket/underkill-agent/releases). You’ll need Bash and, on Linux, the system libcurl and OpenSSL libraries.
+Download a prebuilt binary from [GitHub Releases](https://github.com/lanesket/underkill-agent/releases). You’ll need Bash and, on Linux, the system libcurl and OpenSSL libraries.
 
 To build from source, use Rust 1.95 or later. On Linux, also install `pkg-config` and the development packages for libcurl and OpenSSL.
 
 ```sh
-cargo install --locked --git https://github.com/lanesket/underkill-agent
+cargo install underkill --locked
 ```
 
 Choose a Chat Completions model with tool calling.

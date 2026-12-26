@@ -2,7 +2,7 @@
 
 Update the package version in `Cargo.toml` and update `Cargo.lock`. Run `cargo publish --locked --dry-run` and commit the release. Create and push a tag for that version, for example `v0.1.0`.
 
-The [release workflow](../.github/workflows/release.yml) tests the tagged build on macOS Apple Silicon and Linux x86-64, then attaches the binaries and SHA-256 checksums to a GitHub Release. Linux binaries are built on Ubuntu 24.04 and require the system libcurl and OpenSSL libraries.
+The [release workflow](../.github/workflows/release.yml) tests macOS and Ubuntu 24.04 on ARM64 and x86-64. Pushing a version tag attaches the binaries and SHA-256 checksums to a GitHub Release. Running the workflow manually checks all four builds without publishing. Linux binaries require the system libcurl and OpenSSL libraries.
 
 ## Set up crates.io once
 
