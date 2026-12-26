@@ -15,7 +15,9 @@ The model can answer, run a command with `bash`, or call `compact` to replace ea
 
 ## Quick start
 
-Install with Rust 1.95 or later on macOS or Linux. You’ll need Bash. On Linux, also install `pkg-config` and the development packages for libcurl and OpenSSL.
+Download a prebuilt binary for macOS Apple Silicon or Ubuntu 24.04 x86-64 from [GitHub Releases](https://github.com/lanesket/underkill-agent/releases). You’ll need Bash and, on Linux, the system libcurl and OpenSSL libraries.
+
+To build from source, use Rust 1.95 or later. On Linux, also install `pkg-config` and the development packages for libcurl and OpenSSL.
 
 ```sh
 cargo install --locked --git https://github.com/lanesket/underkill-agent
